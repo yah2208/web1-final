@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <!-- I added this viewport setting so the page can adjust properly on phones, tablets, and desktop screens. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Three Star Media</title>
+
+    <!-- I linked the CSS file now because I will use it later to control the colours, spacing, layout, and responsive design. -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- I used a header because this area contains the logo, navigation, and search at the top of the page. -->
+<header class="site-header">
+
+    <!-- Keeping these items inside one container will help me line them up together later with CSS. -->
+    <div class="header-container">
+
+        <!-- I kept the logo in its own container so I can control its size and position without affecting the menu. -->
+        <div class="logo">
+            <img src="images/logo.png" alt="Three Star Media logo">
+        </div>
+
+        <!-- I used a nav element because these links are the main navigation for the website. -->
+        <nav class="main-nav">
+
+            <!-- I used a list because all of these links belong to the same menu. -->
+            <ul class="nav-list">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#team">Team</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+        </nav>
+
+        <!-- I used a form for the search area because the input and button work together as one action. -->
+        <form class="search-form">
+
+            <!-- The search input lets the user type what they are looking for. -->
+            <input type="search" name="search" placeholder="Search">
+
+            <!-- The button is included so the search can be submitted. -->
+            <button type="submit" aria-label="Submit search">Search</button>
+
+        </form>
+
+    </div>
+
+</header>
+        
+    <!-- I used the main element to keep all the important page content separate from the header and footer. -->
+    <main class="main-content">
+        <!-- I started the main content with the hero section because it is the first thing visitors will see. -->
+<section class="hero-section" id="home">
+
+    <!-- I kept everything for the banner together because later I want the text to sit on top of the image using CSS. -->
+    <div class="hero-content">
+
+        <!-- This image is the main background for the welcome section. -->
+        <img src="images/main-banner.jpg"
+            alt="Modern office workspace"
+            class="hero-image">
+
+        <!-- I placed the heading, paragraph, and button in their own container so I can move them around without affecting the image. -->
+        <div class="hero-text">
+
+            <!-- I only used one h1 because this is the main title of the entire page. -->
+            <h1>Welcome to Three Star Media</h1>
+
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Magnam rerum voluptas nesciunt quam nostrum similique nihil
+                laboriosam provident neque, recusandae voluptate temporibus.
+                Animi accusamus id fuga voluptatibus facilis iusto consequuntur.
+            </p>
+
+            <!-- I made this a link because it will take the user to the contact section instead of submitting information. -->
+            <a href="#contact" class="hero-button">
+                Connect with us
+                <span aria-hidden="true">&#9654;</span>
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- I wanted this section separate from the banner because the layout changes here. My plan is to place the image beside the text on larger screens and stack them on smaller ones. -->
+<section class="about-section" id="about">
+
+    <!-- Keeping the image on its own should make it easier to resize and position later without affecting the text. -->
+    <div class="about-image">
+        <img src="images/about-us.jpg"
+            alt="Office lounge with a table tennis area">
+    </div>
+
+    <!-- Everything that describes the company stays together here so I can control the spacing as one group. -->
+    <div class="about-content">
+
+        <h2>About Us</h2>
+
+        <p>
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+            Libero unde repellendus exercitationem asperiores ducimus
+            placeat, maxime soluta nesciunt pariatur aliquam consequuntur
+            sequi saepe sint praesentium laboriosam perferendis eius amet ad?
+        </p>
+
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            Animi, velit ipsam? Atque accusamus, excepturi corrupti sunt
+            reiciendis soluta quo commodi quidem, non perferendis vel sed
+            facilis rerum cum in exercitationem?
+        </p>
+
+    </div>
+
+</section>
+<!-- I kept all of the services inside one section because they belong to the same part of the page. Later, I can use CSS Grid to arrange the cards differently on desktop and mobile. -->
+<section class="services-section" id="services">
+
+    <h2>Our Services</h2>
+
+    <!-- The larger services come first because that is how they appear in the reference layout. -->
+    <div class="services-featured">
+
+        <!-- Each service has its own article since the image, title, paragraph, and link all describe one complete service. -->
+        <article class="service-card service-card-large">
+
+            <img src="images/digital.jpg"
+                alt="Person using a laptop and phone">
+
+            <div class="service-content">
+                <h3>Digital Transformation</h3>
+
+                <p>
+                    Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                    Eius vel, rem inventore quo tempora animi mollitia eaque
+                    error qui consectetur in reprehenderit magnam at vitae
+                    corporis quaerat deleniti explicabo nisi?
+                </p>
+
+                <!-- This link can be styled like a button later, but it still works as a normal link in the HTML. -->
+                <a href="#" class="service-link">
+                    Digital Plans
+                    <span aria-hidden="true">&#9654;</span>
+                </a>
+            </div>
+
+        </article>
+
+        <article class="service-card service-card-large">
+
+            <img src="images/marketing.jpg"
+                alt="Laptop displaying marketing charts">
+
+            <div class="service-content">
+                <h3>Marketing</h3>
+
+                <p>
+                    Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                    Eius vel, rem inventore quo tempora animi mollitia eaque
+                    error qui consectetur in reprehenderit magnam at vitae
+                    corporis quaerat deleniti explicabo nisi?
+                </p>
+
+                <a href="#" class="service-link">
+                    Marketing Plans
+                    <span aria-hidden="true">&#9654;</span>
+                </a>
+            </div>
+
+        </article>
+
+    </div>
+
+    <!-- These three cards are smaller in the desktop mockup, so I grouped them separately to make that layout easier to build in CSS. -->
+    <div class="services-grid">
+
+        <article class="service-card service-card-small">
+
+            <img src="images/video.jpg"
+                alt="Phone showing a video recording screen">
+
+            <div class="service-content">
+                <h3>Video Production</h3>
+
+                <p>
+                    Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                    Eius vel, rem inventore quo tempora animi mollitia eaque
+                    error qui consectetur in reprehenderit magnam at vitae
+                    corporis quaerat deleniti explicabo nisi?
+                </p>
+
+                <a href="#" class="service-link">
+                    Video Plans
+                    <span aria-hidden="true">&#9654;</span>
+                </a>
+            </div>
+
+        </article>
+
+        <article class="service-card service-card-small">
+
+            <img src="images/web.jpg"
+                alt="Tablet displaying a website design">
+
+            <div class="service-content">
+                <h3>Web Development</h3>
+
+                <p>
+                    Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                    Eius vel, rem inventore quo tempora animi mollitia eaque
+                    error qui consectetur in reprehenderit magnam at vitae
+                    corporis quaerat deleniti explicabo nisi?
+                </p>
+
+                <a href="#" class="service-link">
+                    Web Plans
+                    <span aria-hidden="true">&#9654;</span>
+                </a>
+            </div>
+
+        </article>
+
+        <article class="service-card service-card-small">
+
+            <img src="images/print.jpg"
+                alt="Colourful printed posters on display">
+
+            <div class="service-content">
+                <h3>Print</h3>
+
+                <p>
+                    Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                    Eius vel, rem inventore quo tempora animi mollitia eaque
+                    error qui consectetur in reprehenderit magnam at vitae
+                    corporis quaerat deleniti explicabo nisi?
+                </p>
+
+                <a href="#" class="service-link">
+                    Print Plans
+                    <span aria-hidden="true">&#9654;</span>
+                </a>
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+<!-- I kept vision content in its own section because the reference uses a full-width banner here instead of another card layout. -->
+<section class="vision-section">
+
+    <!-- The image and text stay in the same container because I want the text to sit over the image once I start the CSS. -->
+    <div class="vision-content">
+
+        <img src="images/vision.jpg"
+            alt="Paper boats representing ideas and direction"
+            class="vision-image">
+
+        <!-- Keeping the text separate should make it easier to position and keep readable over the background image. -->
+        <div class="vision-text">
+
+            <h2>Our Vision</h2>
+
+            <p>
+                Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                In nobis rem deleniti aut accusantium rerum est commodi
+                molestiae, ratione officiis fuga error. Veritatis
+                exercitationem delectus ab dolorem.
+            </p>
+
+            <!-- This works as a link because it could lead to another page or more information about the company. -->
+            <a href="#" class="vision-link">
+                Learn More
+                <span aria-hidden="true">&#9654;</span>
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- also here I kept the team members in their own section because both profiles share the same type of content and will use a similar layout. -->
+<section class="team-section" id="team">
+
+    <h2>Our Team</h2>
+
+    <!-- Grouping the profiles together will make it easier to place them side by side on larger screens and stack them on mobile. -->
+    <div class="team-grid">
+
+        <!-- Each person has their own article because the photo, name, role, and description all belong to one team member. -->
+        <article class="team-member">
+
+            <img src="images/john.jpg"
+                alt="John Doe from Three Star Media"
+                class="team-image">
+
+            <!-- Keeping the text separate from the photo should make the spacing easier to control later. -->
+            <div class="team-content">
+
+                <h3>John Doe</h3>
+                <p class="team-role">CEO and Co-owner</p>
+
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    Cumque, autem? Consequuntur, voluptas! Voluptatibus,
+                    corrupti natus. Quaerat, eligendi provident. Veniam
+                    exercitationem repellendus maxime quidem cumque
+                    temporibus libero possimus reprehenderit doloremque.
+                </p>
+
+            </div>
+
+        </article>
+
+        <article class="team-member">
+
+            <img src="images/bob.jpg"
+                alt="Bob Rite from Three Star Media"
+                class="team-image">
+
+            <div class="team-content">
+
+                <h3>Bob Rite</h3>
+                <p class="team-role">CFO and Co-owner</p>
+
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    Cumque, autem? Consequuntur, voluptas! Voluptatibus,
+                    corrupti natus. Quaerat, eligendi provident. Veniam
+                    exercitationem repellendus maxime quidem cumque
+                    temporibus libero possimus reprehenderit doloremque.
+                </p>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+<!-- I kept everything related to contacting the company in one section because the form, hours, and map all belong together. -->
+<section class="contact-section" id="contact">
+
+    <h2>Contact Us</h2>
+
+    <!-- The contact form comes first because it is the main action visitors will use on this section. -->
+    <div class="contact-form">
+
+        <form action="#" method="post">
+
+            <!-- Labels make the form easier to understand and improve accessibility. -->
+            <div class="form-group">
+                <label for="fullname">Full Name</label>
+                <input
+                    type="text"
+                    id="fullname"
+                    name="fullname">
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email">
+            </div>
+
+            <div class="form-group">
+                <label for="message">Message</label>
+
+                <!-- I used a textarea here because the message can be longer than a single line. -->
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="8"></textarea>
+
+            </div>
+
+            <!-- This button submits the information entered in the form. -->
+            <button type="submit" class="send-button">
+                Send
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+<!-- I kept the business hours in their own section because a table is the clearest way to organize this information. -->
+<section class="hours-section">
+
+    <h2>Hours of Operation</h2>
+
+    <!-- A table works well here since visitors can quickly compare the days and opening hours. -->
+    <table class="hours-table">
+
+        <thead>
+            <tr>
+                <th>Days</th>
+                <th>Hours</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+            <tr>
+                <td>Monday - Friday</td>
+                <td>9 AM - 6 PM</td>
+            </tr>
+
+            <tr>
+                <td>Saturday - Sunday</td>
+                <td>Closed</td>
+            </tr>
+
+        </tbody>
+
+    </table>
+
+</section>
+<!-- I gave the map its own section because it's different from the contact form and helps visitors find the office. -->
+<section class="location-section">
+
+    <h2>Location</h2>
+
+    <!-- I'll style this iframe later so it fits nicely with the rest of the page. -->
+    <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d22442.23669993108!2d-75.7570177!3d45.3499274!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4cce0718d7f1a1d1%3A0x8b4dbe4dbb7c6ef!2sAlgonquin%20College!5e0!3m2!1sen!2sca!4v1658765432100!5m2!1sen!2sca"
+        width="600"
+        height="450"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+
+</section>
+
+    </main>
+
+    <!-- I used a footer element because the copyright information belongs at the bottom of the page. -->
+    <footer class="site-footer">
+    <!-- This information belongs at the bottom of the page, so the footer is the best place for it. -->
+    <div class="footer-content">
+
+        <p>
+            &copy; Copyright Three Star Media, 2020
+        </p>
+
+        <p>
+            All images are taken from
+            <a href="https://unsplash.com" target="_blank">Unsplash</a>.
+        </p>
+
+    </div>
+
+</footer>
+
+
+</body>
+
+</html>
