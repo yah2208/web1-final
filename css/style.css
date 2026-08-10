@@ -1,0 +1,459 @@
+/* I used this reset so the default browser spacing does not affect my design. */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* I removed the default spacing because I want to control it myself later. */
+html,
+body,
+h1,
+h2,
+h3,
+p,
+ul {
+    margin: 0;
+    padding: 0;
+}
+
+/* I removed the bullets because I don't need them for my navigation. */
+ul {
+    list-style: none;
+}
+
+/* I am using Open Sans because it is the font used for this project. */
+body {
+    font-family: "Open Sans", sans-serif;
+}
+/* I started with the mobile layout first because the assignment asks for a mobile-first approach. */
+.site-header {
+    background-color: #222;
+}
+
+/* I kept the header content together so I can control the spacing and layout more easily. */
+.header-container {
+    display: flex;
+    flex-direction: column;
+}
+
+/* I gave the logo area the gold background because that is how it appears in the mobile mockup. */
+.logo {
+    background-color: #c78c06;
+    padding: 1rem;
+}
+
+/* I limited the logo size so it does not take too much space on smaller screens. */
+.logo img {
+    width: 70px;
+    height: auto;
+}
+/* I stacked the navigation links because the mobile mockup shows them one under another. */
+.nav-list {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+/* I made the links fill the available width so they are easier to tap on a small screen. */
+.nav-list a {
+    display: block;
+    color: #c78c06;
+    text-decoration: none;
+    padding: 1rem;
+}
+
+/* I used the gold background for the active link because that is how Home appears in the mockup. */
+.nav-list a[href="#home"] {
+    background-color: #c78c06;
+    color: #222;
+}
+/* I kept the search box in one row because that matches the mobile mockup. */
+.search-form {
+    display: flex;
+    width: 100%;
+}
+
+/* I let the input take most of the space so there is enough room to type. */
+.search-form input {
+    flex: 1;
+    padding: 0.75rem;
+    border: 1px solid #c78c06;
+    font: inherit;
+}
+
+/* I kept the search button simple and used the project colours so it matches the rest of the header. */
+.search-form button {
+    background-color: #222;
+    color: #c78c06;
+    border: 1px solid #c78c06;
+    padding: 0.75rem 1rem;
+    cursor: pointer;
+}
+/* I kept the hero image full width because it should fill the top section on mobile. */
+.hero-image {
+    width: 100%;
+    display: block;
+}
+
+/* I made this container relative so I can place the text over the banner later. */
+.hero-content {
+    position: relative;
+}
+
+/* I placed the text over the bottom of the hero image so it looks like the mockup. */
+.hero-text {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.65);
+    color: white;
+    padding: 1rem;
+}
+
+/* I made the main heading larger because it needs to stand out as the first title on the page. */
+.hero-text h1 {
+    font-size: 2.5rem;
+    line-height: 1.1;
+    margin-bottom: 1rem;
+}
+
+/* I added some space below the paragraph so the button does not sit too close to the text. */
+.hero-text p {
+    line-height: 1.5;
+    margin-bottom: 1rem;
+}
+
+/* I styled the link like a button because that is how it appears in the mockup. */
+.hero-button {
+    display: inline-block;
+    background-color: #c78c06;
+    color: #222;
+    text-decoration: none;
+    padding: 1rem 1.25rem;
+}
+/* I kept the About section simple on mobile so the image and text can stack naturally. */
+.about-section {
+    background-color: #ffe6ac;
+}
+
+/* I made the image fill the section width so it matches the mobile layout better. */
+.about-image img {
+    width: 100%;
+    display: block;
+}
+
+/* I added padding around the text so it does not sit too close to the edges. */
+.about-content {
+    padding: 1rem;
+}
+
+/* I made the section heading larger so it is easy to notice when scrolling. */
+.about-content h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+/* I added some spacing between the paragraphs to keep the text easier to read. */
+.about-content p {
+    line-height: 1.5;
+    margin-bottom: 1rem;
+}
+/* I added some space around the services so the cards do not touch the sides of the screen. */
+.services-section {
+    padding: 1rem;
+}
+
+/* I made this heading larger because it is the main title for the services section. */
+.services-section > h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+/* I kept both service groups as one column on mobile so every card has enough space. */
+.services-featured,
+.services-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+/* I added space between the two groups so the cards do not look crowded together. */
+.services-featured {
+    margin-bottom: 1rem;
+}
+
+/* I used the light gold colour on the cards because it matches the colours in the mockup. */
+.service-card {
+    background-color: #ffe6ac;
+}
+
+/* I made every service image use the full width of its card. */
+.service-card img {
+    width: 100%;
+    display: block;
+}
+
+/* I kept the text together with some padding so it does not sit against the edges of the card. */
+.service-content {
+    padding: 1rem;
+}
+
+.service-content h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.75rem;
+}
+
+.service-content p {
+    line-height: 1.5;
+    margin-bottom: 1rem;
+}
+
+/* I styled the service links like buttons because that is how they appear in the reference design. */
+.service-link {
+    display: inline-block;
+    background-color: #222;
+    color: white;
+    text-decoration: none;
+    padding: 1rem 1.25rem;
+}
+/* I kept the vision section separate because it has a full-width image with text over it. */
+.vision-section {
+    position: relative;
+}
+
+/* I made the image fill the whole section so it works like a banner on mobile. */
+.vision-image {
+    width: 100%;
+    display: block;
+}
+
+/* I put the vision text over the image because this is how it looks in the mockup. */
+.vision-text {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.65);
+    color: white;
+    padding: 1rem;
+}
+
+/* I made the heading stand out from the paragraph without making it too large on mobile. */
+.vision-text h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.vision-text p {
+    line-height: 1.5;
+    margin-bottom: 1rem;
+}
+
+/* I styled this link like a button because that is how it appears in the reference design. */
+.vision-link {
+    display: inline-block;
+    background-color: #222;
+    color: white;
+    border: 1px solid #c78c06;
+    text-decoration: none;
+    padding: 1rem 1.25rem;
+}
+/* I added some space around the team section so the content does not touch the sides of the screen. */
+.team-section {
+    padding: 1rem;
+}
+
+/* I made the team title larger so it is clear where this section starts. */
+.team-section > h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+/* I kept the team members in one column on mobile because there is not enough space to place them side by side. */
+.team-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+/* I used the light gold background to keep the team cards consistent with the reference design. */
+.team-member {
+    background-color: #ffe6ac;
+}
+
+/* I made the photos fill the width of each team member card. */
+.team-image {
+    width: 100%;
+    display: block;
+}
+
+/* I added padding here to give the name and description some space from the edges. */
+.team-content {
+    padding: 1rem;
+}
+
+.team-content h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.25rem;
+}
+
+/* I made the role a little stronger because it works like a small subtitle under the person's name. */
+.team-role {
+    font-weight: 700;
+    border-bottom: 2px solid #c78c06;
+    padding-bottom: 0.25rem;
+    margin-bottom: 0.75rem;
+}
+
+.team-content p {
+    line-height: 1.5;
+}
+/* I added space around the contact section so the form does not feel too close to the screen edges. */
+.contact-section {
+    padding: 1rem;
+}
+
+/* I made the contact title larger so it is easy to spot when scrolling through the page. */
+.contact-section > h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+/* I kept some space between each form field so the form is easier to read and use. */
+.form-group {
+    margin-bottom: 1rem;
+}
+
+/* I put the labels on their own line so each field is clear on mobile. */
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+/* I made the inputs fill the available width because that works better on smaller screens. */
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #222;
+    font: inherit;
+}
+
+/* I styled the send button with the dark colour from the project so it matches the rest of the design. */
+.send-button {
+    background-color: #222;
+    color: #c78c06;
+    border: none;
+    padding: 0.75rem 1rem;
+    font: inherit;
+    cursor: pointer;
+}
+/* I added the same spacing here so this section lines up with the contact form above it. */
+.hours-section {
+    padding: 1rem;
+}
+
+/* I made the heading the same size as the other section titles to keep the page consistent. */
+.hours-section h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+/* I made the table use the full width because the hours should be easy to read on mobile. */
+.hours-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* I added borders and spacing to separate the information clearly. */
+.hours-table th,
+.hours-table td {
+    border: 1px solid #222;
+    padding: 1rem;
+    text-align: left;
+}
+
+/* I used the light gold colour for the headings to match the project colours. */
+.hours-table th {
+    background-color: #ffe6ac;
+    text-align: center;
+}
+/* I used the same spacing here so the location section stays lined up with the other content. */
+.location-section {
+    padding: 1rem;
+}
+
+/* I kept this heading the same size as the other section titles for a consistent look. */
+.location-section h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+/* I made the map fill the available width so it works properly on smaller screens. */
+.location-section iframe {
+    width: 100%;
+    height: 450px;
+    border: 0;
+    display: block;
+}
+/* I used the dark background here because the footer in the mockup matches the main header colour. */
+.site-footer {
+    background-color: #222;
+    color: #c78c06;
+    padding: 1rem;
+}
+
+/* I kept a little space between the two lines so the footer text is easier to read. */
+.footer-content p {
+    margin-bottom: 0.75rem;
+    line-height: 1.5;
+}
+
+/* I kept the link the same colour as the footer text so it fits with the rest of the footer. */
+.footer-content a {
+    color: #c78c06;
+}/* I used a media query to adjust the layout for larger screens. */
+/* I limited the page width to the maximum required for this project. */
+.header-container,
+.main-content,
+.footer-content {
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+@media (min-width: 760px) {
+/* I changed the header layout so the logo, navigation and search form can sit on one row on larger screens. */
+.header-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+/* I arranged the navigation links in one row on larger screens. */
+.main-nav ul {
+    display: flex;
+    flex-direction: row;
+    gap: 1.5rem;
+}
+/* I made the About section use two columns on larger screens. */
+.about-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+}
+/* I arranged the featured services in two columns on larger screens. */
+.services-featured {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+}
+/* I arranged the smaller services in three columns on larger screens. */
+.services-grid {
+    grid-template-columns: repeat(3, 1fr);
+}
+/* I arranged the team members in three columns on larger screens. */
+.team-grid {
+    grid-template-columns: repeat(3, 1fr);
+}
+}
